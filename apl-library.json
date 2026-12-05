@@ -1,0 +1,20 @@
+{
+  "name": "decord2",
+  "package": "decord2",
+  "version": "1.0.0",
+  "title": "مكتبة decord2 — مكتبة decord للغة APL للغة APL",
+  "description": "مكتبة decord للغة APL. كلمات عربية للغة APL تلف حزمة decord.",
+  "entry": "decord2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "decord2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "decord2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-decord2"
+}
